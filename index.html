@@ -1,1 +1,30 @@
-Hell World (sink)
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Single File Tailwind</title>
+  <!-- Tailwind CSS v4 Play CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  
+  <!-- Optional: Custom theme variables or CSS -->
+  <style type="text/tailwindcss">
+    @theme {
+      --color-brand: #3b82f6;
+    }
+  </style>
+</head>
+<body class="bg-slate-100 flex items-center justify-center min-h-screen p-6">
+
+  <div class="max-w-md bg-white rounded-xl shadow-md p-6 space-y-4">
+    <h1 class="text-2xl font-bold text-slate-900">Hello, Tailwind!</h1>
+    <p class="text-slate-600">
+      This is running in a single HTML file with zero build step.
+    </p>
+    <button class="bg-brand text-white font-medium px-4 py-2 rounded-lg hover:opacity-90 transition">
+      Get Started
+    </button>
+  </div>
+
+</body>
+</html>
